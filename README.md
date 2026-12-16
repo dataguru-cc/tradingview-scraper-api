@@ -72,15 +72,37 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "custom_indicators": [
     {
-      "title": "string",
-      "author": "string",
-      "badge": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
-      "boosts": 0,
+      "title": "Ehlers Fractal Integrity Trail [SchizoQuant]",
+      "author": "SchizoQuant",
+      "badge": "Indicator",
+      "summary": "🟣Ehlers Fractal Integrity Trail is an adaptive trend-following indicator built around John Ehlers' Fractal Adaptive Moving Average (FRAMA), tracking-error-based defensive boundaries, and structural reversal confirmation. Rather than relying on conventional moving-average crossovers, the indicator evaluates price roughness to adjust filtering sensitivity. It combines fractal dimension analysis…",
+      "url": "https://www.tradingview.com/script/BssuTLg0-Ehlers-Fractal-Integrity-Trail-SchizoQuant/",
+      "publication_date": "2026-12-14T08:50:42.000Z",
+      "boosts": 140,
+      "comments_count": 4,
+      "preview_image": "https://s3.tradingview.com/b/BssuTLg0_mid.png?v=1797249084"
+    },
+    {
+      "title": "Apex Sniper PRO V3",
+      "author": "Aashu_Analytics",
+      "badge": "Indicator",
+      "summary": "# 🚀 Apex Sniper PRO V3 | Smart Money Concepts (SMC), Liquidity Sweeps, BOS & Auto Entry/SL/TP **Apex Sniper PRO V3** is a Pine Script v6 trading indicator designed to help traders identify potential market reversals and continuation opportunities using Smart Money Concepts (SMC) and liquidity-based market structure. Instead of filling your chart with unnecessary drawings and multiple indicators…",
+      "url": "https://www.tradingview.com/script/2zCuJSdl-Apex-Sniper-PRO-V3/",
+      "publication_date": "2026-12-13T17:40:45.000Z",
+      "boosts": 26,
       "comments_count": 0,
-      "preview_image": "string"
+      "preview_image": "https://s3.tradingview.com/2/2zCuJSdl_mid.png?v=1797244509"
+    },
+    {
+      "title": "Value Zone Trend [QuantAlgo]",
+      "author": "QuantAlgo",
+      "badge": "Indicator",
+      "summary": "🟢 Overview The Value Zone Trend is a trend-following indicator that reads the trend from initiative volume: the volume that carries price out of the zone where the market has recently accepted value. It helps traders follow trends backed by buyers or sellers acting beyond value, and spot when price has returned to balance, across every timeframe and market. 🟢 How It Works The indicator is built…",
+      "url": "https://www.tradingview.com/script/2fWLVhrL-Value-Zone-Trend-QuantAlgo/",
+      "publication_date": "2026-12-11T13:19:56.000Z",
+      "boosts": 464,
+      "comments_count": 1,
+      "preview_image": "https://s3.tradingview.com/2/2fWLVhrL_mid.png?v=1797000996"
     }
   ],
   "_metadata": {
@@ -128,31 +150,27 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "technical_and_fundamental_analysis": {
     "technical_indicator_summaries": {
-      "rsi": "string",
-      "macd": "string",
-      "moving_averages": "string"
+      "rsi": "Neutral",
+      "macd": "Buy",
+      "moving_averages": "Buy"
     },
     "author_opinions": [
       {
-        "author": "string",
-        "stance": "string",
-        "summary": "string"
+        "author": "AnabelSignals",
+        "stance": "Bullish",
+        "summary": "My dear subscribers, My technical analysis for APPLE is below: The price is coiling around a solid key level - 338.45 Bias - Bullish Technical Indicators: Pivot Points High anticipates a potential price reversal. Super trend shows a clear buy, giving a perfect indicators' convergence. Goal - 3"
+      },
+      {
+        "author": "Sarav_",
+        "stance": "Bearish",
+        "summary": "AAPL is approaching a critical decision zone within its broader ascending channel. While the primary trend remains bullish, the internal daily structure and weakening RSI suggest increasing downside pressure. 🔶 FIBONACCI & MARKET STRUCTURE Measuring the November bullish impulse from $325.06 to $36"
       }
     ],
     "bull_vs_bear_arguments": {
-      "bull": [
-        "string"
-      ],
-      "bear": [
-        "string"
-      ]
+      "bull": [],
+      "bear": []
     },
-    "earnings_call_transcripts": [
-      {
-        "speaker": "string",
-        "text": "string"
-      }
-    ]
+    "earnings_call_transcripts": []
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
@@ -199,15 +217,37 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "trading_strategies": [
     {
-      "title": "string",
-      "author": "string",
-      "badge": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
+      "title": "FVGStructure",
+      "author": "PyneSys",
+      "badge": "Library",
+      "summary": "FVGStructure This library holds the building blocks of fair value gap entry models: the three-candle gap, swing points, breaks of structure and changes of character, the order block before a move, and the extreme of a range of bars. We wrote it for our research scripts, and you can import it into yours. How it works 1. Gaps. Three candles leave a fair value gap when the wicks of the first and the…",
+      "url": "https://www.tradingview.com/script/NTy4fO0s-FVGStructure/",
+      "publication_date": "2026-12-05T12:14:58.000Z",
+      "boosts": 3,
+      "comments_count": 0,
+      "preview_image": "https://s3.tradingview.com/n/NTy4fO0s_mid.png?v=1796482235"
+    },
+    {
+      "title": "VirtualPortfolio",
+      "author": "fly_coolbot",
+      "badge": "Library",
+      "summary": "VirtualPortfolio lets a Pine script hold and trade several symbols at once : a stock/bond/gold mix, a sector rotation, or a risk-parity portfolio. TradingView's built-in strategy engine trades only the chart's symbol, so multi-asset ideas usually cannot be backtested properly. This library keeps a virtual portfolio for you, with cash, positions, commissions, and the performance statistics you'd…",
+      "url": "https://www.tradingview.com/script/uhEQqq3i/",
+      "publication_date": "2026-11-30T04:01:43.000Z",
       "boosts": 0,
       "comments_count": 0,
-      "preview_image": "string"
+      "preview_image": "https://s3.tradingview.com/u/uhEQqq3i_mid.png?v=1796040241"
+    },
+    {
+      "title": "YearlyPerformanceTable",
+      "author": "Ku_Hero",
+      "badge": "Library",
+      "summary": "Yearly Performance Table (library) This library is for strategy authors. It reads the closed trades of your strategy and draws a table with one row per calendar year: Year | Net profit | Max drawdown | Trades | Profit factor | Win rate plus an \"All\" row for the whole history, labelled with the first and last year that has closed trades, e.g. \"All (2012-2026)\". An optional second table shows net…",
+      "url": "https://www.tradingview.com/script/gRtG6oS4-YearlyPerformanceTable/",
+      "publication_date": "2026-11-13T10:11:28.000Z",
+      "boosts": 2,
+      "comments_count": 0,
+      "preview_image": "https://s3.tradingview.com/g/gRtG6oS4_mid.png?v=1794567116"
     }
   ],
   "_metadata": {
