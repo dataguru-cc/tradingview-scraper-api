@@ -1,9 +1,9 @@
 """TradingView scraper API: requests example.
 
 Runs DataGuru's TradingView APIs and prints the JSON they return:
-  - TradingView Custom Indicators: $0.0012 per successful request ($1.20 per 1,000)
-  - TradingView Technical & Fundamental Analysis: $0.0022 per successful request ($2.20 per 1,000)
-  - TradingView Trading Strategies: $0.0012 per successful request ($1.20 per 1,000)
+  - TradingView Custom Indicators: $0.0006 per successful request ($0.60 per 1,000)
+  - TradingView Technical & Fundamental Analysis: $0.0006 per successful request ($0.60 per 1,000)
+  - TradingView Trading Strategies: $0.0006 per successful request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
