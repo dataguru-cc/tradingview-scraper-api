@@ -46,7 +46,7 @@ Scrape community custom indicators from TradingView including title, author, bad
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/indicators`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tradingview-custom-indicators/
 - Documentation: https://dataguru.cc/documentation/tradingview-custom-indicators/
 
@@ -124,7 +124,7 @@ Scrape technical indicator summaries (RSI, MACD, Moving Averages), author opinio
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/analysis`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tradingview-technical-analysis/
 - Documentation: https://dataguru.cc/documentation/tradingview-technical-analysis/
 
@@ -191,7 +191,7 @@ Scrape community trading strategies from TradingView including title, author, ba
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/strategies`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/tradingview-trading-strategies/
 - Documentation: https://dataguru.cc/documentation/tradingview-trading-strategies/
 
